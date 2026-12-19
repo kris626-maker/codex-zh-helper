@@ -1,0 +1,14 @@
+# Build outputs & local toolchains
+build/
+dist/
+tools/node_modules/
+tools/package-lock.json
+
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.user
+*.suo
+.vs/
